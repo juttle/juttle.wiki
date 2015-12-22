@@ -1,5 +1,3 @@
-# Adapter Publishing Checklist
-
 We strive for our adapters to be mutually consistent and as similar to each other as possible. This covers both code and small project-level things like `README.md` and `package.json` files. This consistency makes things easier for users and also for developers who want to create their own adapter and use one of ours as a base.
 
 We also strive for our adapters to look professionally, with correct and consistent information filled-in at various places. This creates an impression that we care about details and don’t let things slip.
