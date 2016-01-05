@@ -27,5 +27,5 @@ We accept GitHub Pull Requests (PRs) with code contributions.
 Our project workflow is organized as a public [Waffle dashboard](https://waffle.io/juttle/juttle) that displays both GitHub issues and PRs.
 
 For more information on how we work, see:
-- [Development Workflow](Development-Workflow.md)
-- [Managing Issues](Managing-Issues.md)
+- [[Development Workflow]]
+- [[Managing Issues]]
