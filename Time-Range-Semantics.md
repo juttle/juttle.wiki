@@ -46,7 +46,7 @@ Note the above allows for
 
 ## Examples
 
-Here are examples of various queries (readily convertible into test cases for various adapters).
+Here are examples of various queries (readily convertible into test cases for various adapters):
 
 ```juttle
 read adapter                                          // Error, no -from/-to/-last.
