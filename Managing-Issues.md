@@ -4,12 +4,12 @@ For guidelines on submitting issues, see [CONTRIBUTING.md](https://github.com/ju
 
 Topics:
 - [Using Waffle](#using-waffle)
-- [[#github-labels]]
-- [[#tracking-issues]]
-- [[#bugs]]
-- [[#questions]]
-- [[#enhancement-requests]]
-- [[#release-notes]]
+- [GitHub Labels](#github-labels)
+- [Tracking Issues](#tracking-issues)
+- [Bugs](#bugs)
+- [Questions](#questions)
+- [Enhancement Requests](#enhancement-requests)
+- [Release Notes](#release-notes)
 
 ## Using Waffle
 
