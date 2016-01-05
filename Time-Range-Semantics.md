@@ -28,7 +28,7 @@ There are few additional rules:
 
   * At least one of `-from`, `-to`, and `-last` must be present. This avoids pathological semantics where not specifying any of these options would return no data because of default for both `-from` and `-to` is `:now:`.
   * Either `-from`/`-to` or `-last` can be present. This avoids confusion about which option has a priority in case of conflicting values.
-  * `-from` must be less or equal to `-to`. This avoids queries which will always return an empty result. The “or equal” part is important because it allows to query for a specific point in time.
+  * `-from` must be less or equal to `-to`. This avoids queries which will always return an empty result.
 
 Together, the options specify query portions and thus a query type:
 
