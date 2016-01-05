@@ -1,6 +1,6 @@
 Project maintainers, please follow these guidelines for sanity of work tracking in our [Waffle workflow](Managing-Issues.md#using-waffle). 
 
-You should also abide by the [contributing guidelines](https://github.com/juttle/juttle/CONTRIBUTING.md), they target external contributors, but have useful information.
+You should also abide by the [contributing guidelines](https://github.com/juttle/juttle/blob/master/CONTRIBUTING.md), they target external contributors, but have useful information.
 
 ## Working on Issues
 
