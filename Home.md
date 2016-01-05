@@ -4,7 +4,7 @@ Welcome to the Juttle project wiki!
 
 If this is your first time hearing about Juttle, a good place to start is the [README](https://github.com/juttle/juttle).
 
-Juttle is an open source project. If you are looking to contribute, thank you! Refer to the [CONTRIBUTING](https://github.com/juttle/juttle/CONTRIBUTING.md) guidelines.
+Juttle is an open source project. If you are looking to contribute, thank you! Refer to the [CONTRIBUTING](https://github.com/juttle/juttle/blob/master/CONTRIBUTING.md) guidelines.
 
 Juttle consists of multiple repositories, see [[Project Organization]].
 
