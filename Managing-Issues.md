@@ -2,7 +2,14 @@ This wiki describes how project Juttle deals with triaging incoming issues (bugs
 
 For guidelines on submitting issues, see [CONTRIBUTING.md](https://github.com/juttle/juttle/CONTRIBUTING.md).
 
-[TOC]
+Topics:
+- [[#using-waffle]]
+- [[#github-labels]]
+- [[#tracking-issues]]
+- [[#bugs]]
+- [[#questions]]
+- [[#enhancement-requests]]
+- [[#release-notes]]
 
 ## Using Waffle
 
@@ -67,7 +74,7 @@ New issues land in the "Incoming" Waffle column and await triage by one of the p
 
 We like to attend to newly filed bugs within a business day or two. When we've looked at the submission, it will acquire a "triaged" label.
 
-Open question: does triage include reproducing the bug?
+:question: Open question: does triage include reproducing the bug?
 
 If we have further questions, we will ask them on the GitHub issue, and the submitter will get an email notification. 
 
