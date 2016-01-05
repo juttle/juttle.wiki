@@ -2,8 +2,6 @@ Project maintainers, please follow these guidelines for sanity of work tracking 
 
 You should also abide by the [contributing guidelines](https://github.com/juttle/juttle/CONTRIBUTING.md), they target external contributors, but have useful information.
 
-[TOC]
-
 ## Working on Issues
 
 As a project maintainer, you will be assigned issues to work on as part of our Waffle-based planning process. You can also self-assign issues by picking up work from "Ready" column, or by reaching into "Backlog".
