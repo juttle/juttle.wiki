@@ -1,16 +1,16 @@
-Many Juttle sources have options for specifying time range of retrieved data (`-to`, `-from`, and `-last`). This document specifies their intended semantics.
+Many Juttle adapters have options for specifying time range of retrieved data (`-to`, `-from`, and `-last`). This document specifies their intended semantics.
 
-Note that not all sources currently adhere to this semantics. We intend to fix this soon.
+Note that not all adapters currently adhere to this semantics. We intend to fix this soon.
 
 ## Queries
 
-Before diving into the options and their semantics, we need to clarify the underlying concepts and terminology. Most sources have an underlying backend and retrieve data from it by allowing the user to specify a *query*. This query can have two portions: *historical* and *live*. The historical portion returns data already stored in the backend (think usual SQL query). The live portion returns data as they are received and stored by the backend (think logs produced by a server in real-time).
+Before diving into the options and their semantics, we need to clarify the underlying concepts and terminology. Most adapters have an underlying backend and retrieve data from it by allowing the user to specify a *query*. This query can have two portions: *historical* and *live*. The historical portion returns data already stored in the backend (think usual SQL query). The live portion returns data as they are received and stored by the backend (think logs produced by a server in real-time).
 
 A query containing only the historical portion is commonly called a *historical query*. Similarly, a query containing only the live portion is called a *live query*. A query which contains both portions is called a *superquery*. Together, these are the three *query types*.
 
-Some sources may support only historical queries or only live queries. In this case they produce an error when a query containing an unsupported portion is specified.
+Some adapters may support only historical queries or only live queries. In this case they produce an error when a query containing an unsupported portion is specified.
 
-Note the whole model is only conceptual, some sources may actually not store any data at all but e.g. generate it on the fly. The important part is that they *behave* as if they did.
+Note the whole model is only conceptual, some adapters may actually not store any data at all but e.g. generate it on the fly. The important part is that they *behave* as if they did.
 
 ## Options
 
