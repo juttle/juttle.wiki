@@ -3,7 +3,7 @@ This wiki describes how project Juttle deals with triaging incoming issues (bugs
 For guidelines on submitting issues, see [CONTRIBUTING.md](https://github.com/juttle/juttle/CONTRIBUTING.md).
 
 Topics:
-- [[#using-waffle]]
+- [Using Waffle](#using-waffle)
 - [[#github-labels]]
 - [[#tracking-issues]]
 - [[#bugs]]
