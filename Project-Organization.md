@@ -29,3 +29,5 @@ Our project workflow is organized as a public [Waffle dashboard](https://waffle.
 For more information on how we work, see:
 - [[Development Workflow]]
 - [[Managing Issues]]
+
+To be notified on updates to the Juttle wiki, subscribe to this RSS feed: `https://github.com/juttle/juttle/wiki.atom` (for example, in Slack you can do this with `/feed` command).
