@@ -22,7 +22,7 @@ The next big milestone after the initial release would take our existing core an
 
 #### Juttle
 - [ ] adapter common refactoring (proc.source base class and ref)
-- [ ] (depends on above) start on live read support in adapters
+- [ ] start on live read support in adapters (depends on above)
 - [ ] Flow control and scheduler model coordinating sources and sinks.
 - [ ] FTS operator
 - [ ] support for points with structure (arrays, objects)
