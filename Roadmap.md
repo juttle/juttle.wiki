@@ -21,7 +21,7 @@ The next big milestone after the initial release would take our existing core an
 ### Headline Features
 
 #### Juttle
-- [ ] adapter common refactoring: proc.source base class and ref
+- [ ] adapter common refactoring (proc.source base class and ref)
 - [ ] (depends on above) start on live read support in adapters
 - [ ] Flow control and scheduler model coordinating sources and sinks.
 - [ ] FTS operator
