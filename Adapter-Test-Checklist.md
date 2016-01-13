@@ -28,5 +28,6 @@ The limit / scale testing is adapter specific. Consider:
 - [ ] Reading a large number of points into memory (with paging, if supported)
 - [ ] Reading with a high number of batch intervals
 - [ ] Reduce by a field that has a large set of values (if optimized)
+- [ ] Writing a large number of points to the adapter (with proper buffering)
 
 These tests wouldn't be run every time in the set of unit tests, but can be combined into a nightly travis job, that loads a predefined large data set.
