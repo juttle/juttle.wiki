@@ -1,0 +1,99 @@
+# DRAFT
+
+## Initial Release (0.1)
+
+Done at Xmas 2015. Followed by 0.2 and 0.3 incremental releases.
+
+### Headline Features
+
+- [x] juttle: language core and CLI for interactive Juttle development
+- [x] juttle-viz: charts library
+- [x] outrigger: local development environment for juttle
+- [x] bultin sources: file, http, emit, stochastic
+- [x] external backends: elastic (logstash), influx, graphite, sqlite, postgres, twitter
+
+## Real Dataflow Release (0.4)
+
+Goal: January 2016
+
+The next big milestone after the initial release would take our existing core and add the necessary bits to make it a respectable dataflow computation model. Specifically this would implement the scheduler and flow control model described in [Juttle Timing Model](https://github.com/juttle/juttle/issues/167) and integrate true live sources that use that model.
+
+### Headline Features
+
+#### Juttle
+- [ ] adapter common refactoring: proc.source base class and ref
+- [ ] (depends on above) start on live read support in adapters
+- [ ] Flow control and scheduler model coordinating sources and sinks.
+- [ ] FTS operator
+- [ ] support for points with structure (arrays, objects)
+
+#### Adapters
+- [ ] elastic adapter: -from / -to
+- [ ] http adapter: time filtering, paging with -offset/-step, http -listen mode
+- [ ] s3 adapter: `read s3` and `write s3` with configurable credentials
+
+#### Outrigger
+- [ ] outrigger: error reporting
+- [ ] outrigger: file browsing
+- [ ] outrigger: in-browser editor and juttle viewer
+- [ ] outrigger: bundle / hot reload
+- [ ] outrigger: support full set of inputs
+- [ ] outrigger: containerized for easy demos
+
+#### Quality
+- [ ] docs: resurrect the tutorial
+- [ ] test coverage: docker-based app tests, demo tests, juttle-viz tests
+
+We expect more incremental releases between 0.4 and 1.0.
+
+## 1.0 Release
+
+Goal: Late spring 2016
+
+The Juttle language will be declared "1.0" as a signal to the community that we believe it to be ready for use. We will be committing to supporting the semantics and syntax of the language so this would imply some stability and backwards compatibility.
+
+### Headline Features
+
+#### Juttle
+- [ ] flow control fully integrated and tested
+- [ ] easier handling of batch / -every through the flowgraph
+- [ ] finalize core modules (Object, Array, Date etc)
+- [ ] finalize standard library
+- [ ] support time series math across streams
+- [ ] optimize `keep`
+- [ ] plan for handling the variety in regular expression dialects in Juttle
+- [ ] generalize filter expressions
+- [ ] support inputs with -juttle and cascading dependencies
+- [ ] refactoring: split out points-parser, stoke, stochastic, remove pub/sub
+- [ ] refactoring: move to ES6
+- [ ] fix juttle bugs: correctness, "WTF", P3
+
+#### Adapters
+- [ ] pseudo live read in adapters: elastic, sql, influx, graphite, http
+- [ ] true live read in adapters such as twitter, kinesis, kafka (to add by user demand)
+- [ ] cassandra adapter: `read cassandra` with filtering on primary and secondary keys and -timeField
+- [ ] Spark integration (experimental)
+
+#### Outrigger
+- [ ] outrigger: embedding of charts
+- [ ] outrigger: app UX improvements
+- [ ] outrigger: work out access to juttle files
+- [ ] juttled: node.js server process exposing the juttle engine over a REST API, separate from outrigger app 
+
+#### Quality
+
+- [ ] test coverage: limits testing in juttle and adapters
+- [ ] docs: contribution guidelines, governance model, conventions, etc
+
+## Beyond 1.0
+
+This is the collection of ideas and features that we explicitly are deciding to NOT gate the 1.0 release on:
+
+- [ ] Implement runtime in a language other than node.js (i.e. spark)
+- [ ] Distribute juttle computation across multiple hosts in a cluster
+- [ ] Superquery across multiple sources (e.g. elastic & kafka)
+- [ ] Optimization on non-linear flowgraphs
+- [ ] Change compiler to not do a double eval
+- [ ] Support for other charting frameworks in outrigger
+- [ ] First class flowgraphs
+- [ ] Orestes project and backend
