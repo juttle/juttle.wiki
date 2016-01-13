@@ -28,3 +28,5 @@ To achieve these goals, run each adapter you are about to publish through this c
     In particular, double-check that the installation and configuration instructions are correct and try them out in a clean environment before publishing to make sure they really work.
 
     Use the [`juttle-influx-adapter`’s `README.md`](https://github.com/juttle/juttle-influx-adapter/blob/master/README.md) as a template and deviate only where necessary.
+
+  * [ ] See [[Adapter Test Checklist]] for a recommended set of testcases.
