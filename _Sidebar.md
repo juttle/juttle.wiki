@@ -1,9 +1,9 @@
 - Project
-   - Project Organization
-   - Development Workflow
-   - Managing Issues
+   - [[Project Organization]]
+   - [[Development Workflow]]
+   - [[Managing Issues]]
 - Adapters
-   - Adapter Publishing Checklist
-   - Adapter Test Checklist
+   - [[Adapter Publishing Checklist]]
+   - [[Adapter Test Checklist]]
 - Design Docs
-   - Time Range Semantics
+   - [[Time Range Semantics]]
