@@ -24,8 +24,8 @@ The next big milestone after the initial release would take our existing core an
 - [ ] adapter common refactoring (proc.source base class and ref)
 - [ ] start on live read support in adapters (depends on above)
 - [ ] Flow control and scheduler model coordinating sources and sinks.
-- [ ] FTS operator
-- [ ] support for points with structure (arrays, objects)
+- [ ] [FTS operator](https://github.com/juttle/juttle/issues/56)
+- [ ] [support for points with structure (arrays, objects)](https://github.com/juttle/juttle/issues/55)
 
 #### Adapters
 - [ ] elastic adapter: -from / -to
@@ -62,7 +62,7 @@ The Juttle language will be declared "1.0" as a signal to the community that we 
 - [ ] support time series math across streams
 - [ ] optimize `keep`
 - [ ] plan for handling the variety in regular expression dialects in Juttle
-- [ ] generalize filter expressions
+- [ ] [generalize filter expressions](https://github.com/juttle/juttle/issues/57)
 - [ ] support inputs with -juttle and cascading dependencies
 - [ ] refactoring: split out points-parser, stoke, stochastic, remove pub/sub
 - [ ] refactoring: move to ES6
