@@ -46,6 +46,7 @@ The next big milestone after the initial release would take our existing core an
 
 #### Quality
 - [ ] docs: resurrect the tutorial [#77](https://github.com/juttle/outrigger/issues/77)
+- [ ] examples: provide a good set of demo-style examples [#15](https://github.com/juttle/outrigger/issues/15)
 - [ ] test coverage: 
    - docker-based app tests [#12](https://github.com/juttle/outrigger/issues/12), [#66](https://github.com/juttle/outrigger/issues/66), 
    - demo tests [#78](https://github.com/juttle/outrigger/issues/77), 
