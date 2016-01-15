@@ -21,28 +21,35 @@ The next big milestone after the initial release would take our existing core an
 ### Headline Features
 
 #### Juttle
-- [ ] adapter common refactoring (proc.source base class and ref)
+- [ ] adapter common refactoring (proc.source base class and ref) [#66](https://github.com/juttle/juttle/issues/66), [#67](https://github.com/juttle/juttle/issues/67)
 - [ ] start on live read support in adapters (depends on above)
-- [ ] Flow control and scheduler model coordinating sources and sinks.
-- [ ] [FTS operator](https://github.com/juttle/juttle/issues/56)
-- [ ] [support for points with structure (arrays, objects)](https://github.com/juttle/juttle/issues/55)
+- [ ] Flow control and scheduler model coordinating sources and sinks [#167](https://github.com/juttle/juttle/issues/167)
+- [ ] FTS operator [#156](https://github.com/juttle/juttle/issues/56)
+- [ ] support for points with structure (arrays, objects) [#55](https://github.com/juttle/juttle/issues/55)
 
 #### Adapters
 - [ ] elastic adapter: -from / -to
-- [ ] http adapter: time filtering, paging with -offset/-step, http -listen mode
-- [ ] s3 adapter: `read s3` and `write s3` with configurable credentials
+- [ ] http adapter: 
+   - time filtering [#194](https://github.com/juttle/juttle/issues/194), 
+   - paging with -offset/-step [#195](https://github.com/juttle/juttle/issues/195), 
+   - http -listen mode [#111](https://github.com/juttle/juttle/issues/111)
+- [ ] s3 adapter: `read s3` and `write s3` with configurable credentials [#196](https://github.com/juttle/juttle/issues/196)
 
 #### Outrigger
-- [ ] outrigger: error reporting
-- [ ] outrigger: file browsing
-- [ ] outrigger: in-browser editor and juttle viewer
+- [ ] outrigger: high level goal to plan for "production" model [#31](https://github.com/juttle/outrigger/issues/31)
+- [ ] outrigger: error reporting [#29](https://github.com/juttle/outrigger/issues/29)
+- [ ] outrigger: file browsing [#76](https://github.com/juttle/outrigger/issues/76)
+- [ ] outrigger: in-browser editor [#30](https://github.com/juttle/outrigger/issues/29) and juttle viewer [#59](https://github.com/juttle/outrigger/issues/59)
 - [ ] outrigger: bundle / hot reload
-- [ ] outrigger: support full set of inputs
-- [ ] outrigger: containerized for easy demos
+- [ ] outrigger: support full set of inputs [#27](https://github.com/juttle/outrigger/issues/27), [#28](https://github.com/juttle/outrigger/issues/28)
+- [ ] outrigger: containerized for easy demos [#20](https://github.com/juttle/outrigger/issues/20)
 
 #### Quality
-- [ ] docs: resurrect the tutorial
-- [ ] test coverage: docker-based app tests, demo tests, juttle-viz tests
+- [ ] docs: resurrect the tutorial [#77](https://github.com/juttle/outrigger/issues/77)
+- [ ] test coverage: 
+   - docker-based app tests [#12](https://github.com/juttle/outrigger/issues/12), [#66](https://github.com/juttle/outrigger/issues/66), 
+   - demo tests [#78](https://github.com/juttle/outrigger/issues/77), 
+   - juttle-viz tests [#16](https://github.com/juttle/juttle-viz/issues/16), [#11](https://github.com/juttle/juttle-viz/issues/11)
 
 We expect more incremental releases between 0.4 and 1.0.
 
@@ -69,7 +76,7 @@ The Juttle language will be declared "1.0" as a signal to the community that we 
 - [ ] fix juttle bugs: correctness, "WTF", P3
 
 #### Adapters
-- [ ] pseudo live read in adapters: elastic, sql, influx, graphite, http
+- [ ] pseudo live read in adapters: elastic, sql, influx, graphite, http [#66](https://github.com/juttle/juttle/issues/66)
 - [ ] true live read in adapters such as twitter, kinesis, kafka (to add by user demand)
 - [ ] cassandra adapter: `read cassandra` with filtering on primary and secondary keys and -timeField
 - [ ] Spark integration (experimental)
