@@ -24,7 +24,7 @@ More examples are provided in the documentation, and demos will be available [so
 
 We haven't started a project blog yet.
 
-The roadmap is published on this wiki [[here][Roadmap]].
+The roadmap is published on this wiki: [[Roadmap]].
 
 We track work using GitHub issues. Our public [Waffle dashboard](https://waffle.io/juttle/juttle) brings together issues from all Juttle repositories.
 
