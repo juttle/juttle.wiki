@@ -33,7 +33,7 @@ Value | `toString` | `inspect`
 `NaN` | `NaN` | `NaN`
 `""` | (empty string) | `""`
 `"abcd"` | `"abcd"` | `"abcd"`
-`//`[<sup>1</sup>](#fn1)  | `//`  | `//`
+`/(?:)/`[<sup>1</sup>](#fn1)  | `/(?:)/`  | `/(?:)/`
 `/abcd/` | `/abcd/` | `/abcd/`
 `:2015-01-01T00:00:05:` | `2015-01-01T00:00:05.000Z` | `:2015-01-01T00:00:05.000Z:`
 `:5 seconds:` | `00:00:05.000` | `:00:00:05.000:`
@@ -67,6 +67,6 @@ This design draws most inspiration from Ruby.
 
 ---
 
-<a name="fn1"><sup>1</sup> This is actually invalid Juttle syntax as `//` will always be parsed as a comment. But empty regexps can be created programmatically.
+<a name="fn1"><sup>1</sup> This is an empty regular expression literal. It can’t be written as `//` because it would always be parsed as a comment.
 
 <a name="fn2"><sup>2</sup> This is actually invalid Juttle syntax as there are not filter literals in Juttle. At the moment, one can create filter values only using the `filter` input.
