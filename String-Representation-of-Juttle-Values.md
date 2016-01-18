@@ -69,4 +69,4 @@ This design draws most inspiration from Ruby.
 
 <a name="fn1"><sup>1</sup> This is an empty regular expression literal. It can’t be written as `//` because it would always be parsed as a comment.
 
-<a name="fn2"><sup>2</sup> This is actually invalid Juttle syntax as there are not filter literals in Juttle. At the moment, one can create filter values only using the `filter` input.
+<a name="fn2"><sup>2</sup> This is actually invalid Juttle syntax as there are no filter literals in Juttle. At the moment, one can’t create filter values, but it should be possible to do so soon using the `filter` input.
