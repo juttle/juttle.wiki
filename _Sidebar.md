@@ -7,5 +7,6 @@
    - [[Adapter Publishing Checklist]]
 - Design Docs
    - [[Time Range Semantics]]
+   - [[String Representation of Juttle Values]]
 - Test Docs
    - [[Adapter Test Checklist]]
