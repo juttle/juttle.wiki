@@ -4,6 +4,7 @@
    - [[Project Organization]]
    - [[Development Workflow]]
    - [[Managing Issues]]
+   - [[Adding Wikis]]
    - [[Adapter Publishing Checklist]]
 - Design Docs
    - [[Time Range Semantics]]
