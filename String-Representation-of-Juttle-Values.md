@@ -32,7 +32,7 @@ Value | `toString` | `inspect`
 `Infinity` | `Infinity` | `Infinity`
 `NaN` | `NaN` | `NaN`
 `""` | (empty string) | `""`
-`"abcd"` | `"abcd"` | `"abcd"`
+`"abcd"` | `abcd` | `"abcd"`
 `/(?:)/`[<sup>1</sup>](#fn1)  | `/(?:)/`  | `/(?:)/`
 `/abcd/` | `/abcd/` | `/abcd/`
 `:2015-01-01T00:00:05:` | `2015-01-01T00:00:05.000Z` | `:2015-01-01T00:00:05.000Z:`
