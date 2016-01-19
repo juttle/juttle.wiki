@@ -30,6 +30,4 @@ We track work using GitHub issues. Our public [Waffle dashboard](https://waffle.
 
 ## Adding Wikis
 
-To add a new page / document to this wiki, simply click "New Page" and write in markdown. Once you save the new page, it's on the wiki, but not exposed in the sidebar menu, so effectively hidden. If you want the page to be advertised, edit the sidebar menu to add a link to it in the right section.
-
-If you see something wrong on a given wiki, or want to add content, just edit in place. If you want to leave a comment or ask a question, that's best done in our [Gitter chat room](https://gitter.im/juttle/juttle), since GitHub wiki has no commenting support.
+See [[Adding Wikis]] - it's pretty straightforward!
