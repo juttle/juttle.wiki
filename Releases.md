@@ -64,4 +64,4 @@ When releasing a Juttle component, use the following steps:
 
   8. **Add the release to GitHub.** Go to the Releases tab and add your new release, copying the changelog entry as its description.
 
-  8. **Mark the component as released.** Check the checkbox in the tracking issue, add the version number of the last release there (so others don’t have to look it up), announce the release as appropriate and ping owners of any depending components.
+  8. **Mark the component as released.** Check the checkbox in the tracking issue, add the version number of the last release there (so others don’t have to look it up), announce the release as appropriate, and ping owners of any depending components.
