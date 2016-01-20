@@ -6,6 +6,7 @@
    - [[Managing Issues]]
    - [[Adding Wikis]]
    - [[Adapter Publishing Checklist]]
+   - [[Releases]]
 - Design Docs
    - [[Time Range Semantics]]
    - [[String Representation of Juttle Values]]
