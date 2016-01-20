@@ -37,7 +37,7 @@ Component | Owner | Covers
 `juttle-postgres-adapter` | @VladVega | @demmer
 `juttle-sql-adapter-common` | @VladVega | @demmer
 `juttle-sqlite-adapter` | @VladVega | @demmer
-`juttle-twiter-adapter` | @demmer | ?
+`juttle-twitter-adapter` | @demmer | ?
 `juttle-viz` | @go-oleg | @demmer
 `juttle-client-library` | @go-oleg | @demmer
 `outrigger` | @mstemm | @demmer
