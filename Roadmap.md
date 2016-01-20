@@ -1,4 +1,15 @@
-# DRAFT
+## Planned Releases
+
+- [x] [0.1 Initial Release](#initial-release-0.1)
+- [ ] [0.4 Real Dataflow Release](#real-dataflow-release-0.4)
+- [ ] [1.0 Release](#1.0-release)
+- [Beyond 1.0](#beyond-1.0)
+
+There will be intermediate releases about every 2 weeks, see [[Releases]].
+
+The nearest release is planned out, with headline features linked to specific GitHub issues.
+
+For 1.0 and beyond, run this [waffle query for "idea" issues](https://waffle.io/juttle/juttle?label=idea).
 
 ## Initial Release (0.1)
 
@@ -28,12 +39,14 @@ The next big milestone after the initial release would take our existing core an
 - [ ] support for points with structure (arrays, objects) [#55](https://github.com/juttle/juttle/issues/55)
 
 #### Adapters
-- [ ] elastic adapter: -from / -to
+- [ ] elastic adapter: support live [#52](https://github.com/juttle/juttle-elastic-adapter/issues/52)
 - [ ] http adapter: 
    - time filtering [#194](https://github.com/juttle/juttle/issues/194), 
    - paging with -offset/-step [#195](https://github.com/juttle/juttle/issues/195), 
    - http -listen mode [#111](https://github.com/juttle/juttle/issues/111)
-- [ ] s3 adapter: `read s3` and `write s3` with configurable credentials [#196](https://github.com/juttle/juttle/issues/196)
+- [ ] s3 adapter (new): `read s3` and `write s3` with configurable credentials [#196](https://github.com/juttle/juttle/issues/196)
+- [ ] redis adapter: TBD improvements
+- [ ] opentsdb adapter (new)
 
 #### Outrigger
 - [ ] outrigger: high level goal to plan for "production" model [#31](https://github.com/juttle/outrigger/issues/31)
@@ -63,23 +76,23 @@ The Juttle language will be declared "1.0" as a signal to the community that we 
 ### Headline Features
 
 #### Juttle
-- [ ] flow control fully integrated and tested
-- [ ] easier handling of batch / -every through the flowgraph
-- [ ] finalize core modules (Object, Array, Date etc)
-- [ ] finalize standard library
-- [ ] support time series math across streams
-- [ ] optimize `keep`
-- [ ] plan for handling the variety in regular expression dialects in Juttle
-- [ ] [generalize filter expressions](https://github.com/juttle/juttle/issues/57)
-- [ ] support inputs with -juttle and cascading dependencies
+- [ ] flow control fully integrated and tested [#167](https://github.com/juttle/juttle/issues/167) + followup
+- [ ] easier handling of batch / -every through the flowgraph [#52](https://github.com/juttle/juttle/issues/52), [#53](https://github.com/juttle/juttle/issues/53)
+- [ ] finalize core modules (Object, Array, Date etc) [#58](https://github.com/juttle/juttle/issues/58)
+- [ ] finalize standard library [#219](https://github.com/juttle/juttle/issues/219)
+- [ ] support time series math across streams [#220](https://github.com/juttle/juttle/issues/220)
+- [ ] optimize `keep` [#221](https://github.com/juttle/juttle/issues/221)
+- [ ] plan for handling the variety in regular expression dialects in Juttle [#222](https://github.com/juttle/juttle/issues/222)
+- [ ] generalize filter expressions [#57](https://github.com/juttle/juttle/issues/57)
+- [ ] support inputs with -juttle and cascading dependencies [j#148](https://github.com/juttle/juttle/issues/148), [o#28](https://github.com/juttle/outrigger/issues/28)
 - [ ] refactoring: split out points-parser, stoke, stochastic, remove pub/sub
 - [ ] refactoring: move to ES6
 - [ ] fix juttle bugs: correctness, "WTF", P3
 
 #### Adapters
-- [ ] pseudo live read in adapters: elastic, sql, influx, graphite, http [#66](https://github.com/juttle/juttle/issues/66)
+- [ ] pseudo live read in adapters: elastic [#52](https://github.com/juttle/juttle-elastic-adapter/issues/52), sql, influx, graphite, http [#66](https://github.com/juttle/juttle/issues/66)
 - [ ] true live read in adapters such as twitter, kinesis, kafka (to add by user demand)
-- [ ] cassandra adapter: `read cassandra` with filtering on primary and secondary keys and -timeField
+- [ ] cassandra adapter: `read cassandra` with filtering on primary and secondary keys and -timeField [#223](https://github.com/juttle/juttle/issues/223)
 - [ ] Spark integration (experimental)
 
 #### Outrigger
