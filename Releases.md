@@ -29,18 +29,18 @@ Here is a list of components that are part of the release with their owners and 
 Component | Owner | Covers
 --------- | ----- | ------
 `juttle` | @dmajda | @demmer
-`juttle-elastic-adapter` | @davidvgalbraith | ?
-`juttle-gmail-adapter` | @mstemm | ?
-`juttle-graphite-adapter` | @rlgomes | ?
-`juttle-influx-adapter` | @bkutil | ?
-`juttle-mysql-adapter` | @VladVega | ?
-`juttle-postgres-adapter` | @VladVega | ?
-`juttle-sql-adapter-common` | @VladVega | ?
-`juttle-sqlite-adapter` | @VladVega | ?
+`juttle-elastic-adapter` | @davidvgalbraith | @demmer
+`juttle-gmail-adapter` | @mstemm | @demmer
+`juttle-graphite-adapter` | @rlgomes | @demmer
+`juttle-influx-adapter` | @bkutil | @demmer
+`juttle-mysql-adapter` | @VladVega | @demmer
+`juttle-postgres-adapter` | @VladVega | @demmer
+`juttle-sql-adapter-common` | @VladVega | @demmer
+`juttle-sqlite-adapter` | @VladVega | @demmer
 `juttle-twiter-adapter` | @demmer | ?
-`juttle-viz` | @go-oleg | ?
-`juttle-client-library` | @go-oleg | ?
-`outrigger` | @mstemm | ?
+`juttle-viz` | @go-oleg | @demmer
+`juttle-client-library` | @go-oleg | @demmer
+`outrigger` | @mstemm | @demmer
 
 ## Releasing a Component
 
