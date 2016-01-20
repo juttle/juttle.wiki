@@ -1,9 +1,9 @@
 ## Planned Releases
 
-- [x] [0.1 Initial Release](#initial-release-0.1)
-- [ ] [0.4 Real Dataflow Release](#real-dataflow-release-0.4)
-- [ ] [1.0 Release](#1.0-release)
-- [Beyond 1.0](#beyond-1.0)
+- [x] [0.1 Initial Release](#initial-release-01)
+- [ ] [0.4 Real Dataflow Release](#real-dataflow-release-04)
+- [ ] [1.0 Release](#10-release)
+- [Beyond 1.0](#beyond-10)
 
 There will be intermediate releases about every 2 weeks, see [[Releases]].
 
