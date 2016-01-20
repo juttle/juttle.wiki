@@ -46,7 +46,7 @@ Component | Owner | Covers
 
 When releasing a Juttle component, use the following steps:
 
-  1. **Make sure you are ready to release code-wise.** In particular, go through open PRs and make sure all that are needed for the release get merged.
+  1. **Make sure you are ready to release code-wise.** In particular, go through open PRs and make sure all that are needed for the release get merged. Also make sure the tests are green both locally and in Travis CI.
 
   2. **Make sure new versions of all changed dependencies have been released.** You can determine this by looking at the tracking issue.
 
