@@ -46,22 +46,24 @@ Component | Owner | Covers
 
 When releasing a Juttle component, use the following steps:
 
-  1. **Make sure new versions of all changed dependencies have been released.** You can determine this by looking at the tracking issue.
+  1. **Make sure you are ready to release code-wise.** In particular, go through open PRs and make sure all that are needed for the release get merged.
 
-  2. **Create a branch for changes related to the release and switch to it.**
+  2. **Make sure new versions of all changed dependencies have been released.** You can determine this by looking at the tracking issue.
 
-  3. **Edit `package.json ` to update versions of all changed dependencies and commit that change.** Note that in some cases we use `>=` instead of `^` to specify a dependency version so no update may actually be necessary. In any case, make sure you have updated versions installed locally using `npm update` before proceeding further.
+  3. **Create a branch for changes related to the release and switch to it.**
 
-  4. **Update the code to adapt to breaking changes in updated dependencies.** This mainly involves walking through dependencies’ changelogs, running tests locally, and exercising things manually as appropriate. Commit any changes in separate commits, each dealing with specific adaptation.
+  4. **Edit `package.json ` to update versions of all changed dependencies and commit that change.** Note that in some cases we use `>=` instead of `^` to specify a dependency version so no update may actually be necessary. In any case, make sure you have updated versions installed locally using `npm update` before proceeding further.
 
-  5. **Write a changelog entry for the new release.** It should contain all changes done since the last release which can affect the user in any way. It doesn’t need to mention internal changes, fixes such as typos, etc. In general, after reading the entry the user should have a good idea what changed since the last version and what he/she will need to adapt after the upgrade. Put the changelog modification into a separate commit.
+  5. **Update the code to adapt to breaking changes in updated dependencies.** This mainly involves walking through dependencies’ changelogs, running tests locally, and exercising things manually as appropriate. Commit any changes in separate commits, each dealing with specific adaptation.
+
+  6. **Write a changelog entry for the new release.** It should contain all changes done since the last release which can affect the user in any way. It doesn’t need to mention internal changes, fixes such as typos, etc. In general, after reading the entry the user should have a good idea what changed since the last version and what he/she will need to adapt after the upgrade. Put the changelog modification into a separate commit.
 
     It may happen at this point that you’ll find there are no changes since the last release and that the component works just fine with new versions of its dependencies. In that case, skip releasing the new version and go to the last step.
 
-  6. **Get the changes in.** Create a PR from your branch, get a review the usual way, and merge it.
+  7. **Get the changes in.** Create a PR from your branch, get a review the usual way, and merge it.
 
-  7. **Release new version.** To do that, use [`cut-release`](https://www.npmjs.com/package/cut-release). It will update `package.json`, create a tag, push the changes to GitHub and publish a npm package. Use semantic versioning rules to decide what version number the new version should have.
+  8. **Release new version.** To do that, use [`cut-release`](https://www.npmjs.com/package/cut-release). It will update `package.json`, create a tag, push the changes to GitHub and publish a npm package. Use semantic versioning rules to decide what version number the new version should have.
 
-  8. **Add the release to GitHub.** Go to the Releases tab and add your new release, copying the changelog entry as its description.
+  9. **Add the release to GitHub.** Go to the Releases tab and add your new release, copying the changelog entry as its description.
 
-  8. **Mark the component as released.** Check the checkbox in the tracking issue, add the version number of the last release there (so others don’t have to look it up), announce the release as appropriate, and ping owners of any depending components.
+  10. **Mark the component as released.** Check the checkbox in the tracking issue, add the version number of the last release there (so others don’t have to look it up), announce the release as appropriate, and ping owners of any depending components.
