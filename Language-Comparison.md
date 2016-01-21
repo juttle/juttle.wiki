@@ -22,7 +22,7 @@ Now let's look at the primitives provided by Juttle and others. For Spark, where
 | --------- | ------ | ------- | 
 | Load data from file | `read file -file 'path'` | sc.textFile('path') | 
 | Load data from other external storage | `read adapter ...` | ? (chapter 6) |
-| Select subset of the data matching a filter | `read ... filter-expr`, or `read ... \ filter filter-expr` | rdd.filter(filter-function)
+| Select subset of the data matching a filter | `read ... filter-expr`, or `read ... | filter filter-expr` | rdd.filter(filter-function)
 | Count data points | `reduce count()` | rdd.count() |
 | Count how many times a given value appears | `reduce count() by field` | rdd.countByValue() | 
 | Get a few data points | `(head N; tail N)` | rdd.take(N) |
@@ -33,7 +33,7 @@ Now let's look at the primitives provided by Juttle and others. For Spark, where
 | Compute a reduction of the data | `reduce y = reducer(x)` | rdd.reduce(function(x,y)) or rdd.fold(zeroValue)(function(x,y)) or rdd.aggregate |
 | Specific reduction: average | `reduce avg(value)` | See [note 3](#note-3) |
 | Apply given function to each element | `put y = reducer(x)`, or `reduce z = reducer(x)`, depending on desired outcome: field added to each element, or result returned | rdd.foreach(function) |
-| Compute new field for each element of the dataset | `put y = x*x` | rdd.map(y => x*x) |
+| Compute new field for each element of the dataset | `put y = x * x` | rdd.map(y => x * x) |
 | Transpose fields of data points into separate data points | `put field = reducer() | split field` (the reverse operation is `pluck`) | rdd.flatMap(function) |
 | Sample the dataset | See [note 2](note-2) | rdd.sample(withReplacement, fraction)
 | Combine datasets into one | merge via `(flowgraph-1; flowgraph-2) | ...` | rdd.union(other-rdd) |
@@ -47,7 +47,7 @@ Now let's look at the primitives provided by Juttle and others. For Spark, where
 The set operations "subtract" and "cartesian" are not provided as Juttle primitives, but can be implemented as user-defined subroutines.
 
 ###### Note 2
-Downsampling is provided as a timechart parameter in juttle-viz library. To sample a streaming dataset in the flowgraph, one can filter on modulo count, or modulo time, such as `put s = count()%10 | filter s = 0`.
+Downsampling is provided as a timechart parameter in juttle-viz library. To sample a streaming dataset in the flowgraph, one can filter on modulo count, or modulo time, such as `put s = count() % 10 | filter s = 0`.
 
 ###### Note 3
 The Spark way to code up `reduce avg()` is complex enough to warrant its own section. The Scala code is most concise, Python would be a bit more verbose, and Java a lot more verbose:
