@@ -34,6 +34,7 @@ Component | Owner | Covers
 `juttle-graphite-adapter` | @rlgomes | @demmer
 `juttle-influx-adapter` | @bkutil | @demmer
 `juttle-mysql-adapter` | @VladVega | @demmer
+`juttle-opentsdb-adapter` | @VladVega | @demmer
 `juttle-postgres-adapter` | @VladVega | @demmer
 `juttle-sql-adapter-common` | @VladVega | @demmer
 `juttle-sqlite-adapter` | @VladVega | @demmer
