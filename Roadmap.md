@@ -50,7 +50,7 @@ The next big milestone after the initial release would take our existing core an
 
 #### Outrigger
 - [ ] outrigger: high level goal to plan for "production" model [#31](https://github.com/juttle/outrigger/issues/31)
-- [ ] outrigger: error reporting [#29](https://github.com/juttle/outrigger/issues/29)
+- [x] outrigger: error reporting [#29](https://github.com/juttle/outrigger/issues/29)
 - [ ] outrigger: file browsing [#76](https://github.com/juttle/outrigger/issues/76)
 - [ ] outrigger: in-browser editor [#30](https://github.com/juttle/outrigger/issues/29) and juttle viewer [#59](https://github.com/juttle/outrigger/issues/59)
 - [ ] outrigger: bundle / hot reload
