@@ -45,7 +45,9 @@ Component | Owner | Covers
 
 ## Releasing a Component
 
-When releasing a Juttle component, use the following steps:
+### Major or Minor Version
+
+When releasing new major or minor version of a Juttle component (e.g. 0.5.0) as part of a regular release, use the following steps:
 
   1. **Make sure you are ready to release code-wise.** In particular, go through open PRs and make sure all that are needed for the release get merged. Also make sure the tests are green both locally and in Travis CI.
 
@@ -68,3 +70,24 @@ When releasing a Juttle component, use the following steps:
   9. **Add the release to GitHub.** Go to the Releases tab and add your new release, copying the changelog entry as its description.
 
   10. **Mark the component as released.** Check the checkbox in the tracking issue, add the version number of the last release there (so others don’t have to look it up), announce the release as appropriate, and ping owners of any depending components.
+
+### Patch Version
+
+When releasing new patch version of a Juttle component (e.g. 0.5.1), use the following steps:
+
+  1. **Create a branch for patch releases and switch to it.** For example, when releasing version 0.5.1, create a 0.5.x branch based off the v0.5.0 tag.
+
+     Skip creating the branch if the released version is not the first patch version based on given major or minor version and the branch already exists (e.g. when you are releasing version 0.5.2 and you already created the branch when releasing 0.5.1).
+
+     You can also skip creating the branch and release directly from master if there are no changes in the code since the last release except the fixes you want to publish now.
+
+  2. **Make sure the fixes you want to publish are in.** Typically, this means creating a PR against your branch with the fixes and appropriate changelog entries, getting a review the usual way, and merging it.
+Make sure the tests are green both locally and in Travis CI with the fixes in.
+
+  3. **Release new version.** To do that, use [`cut-release`](https://www.npmjs.com/package/cut-release). It will update `package.json`, create a tag, push the changes to GitHub and publish a npm package. Use semantic versioning rules to decide what version number the new version should have.
+
+  4. **Add the release to GitHub.** Go to the Releases tab and add your new release, copying the changelog entry as its description.
+
+  5. **Merge the patch releases branch back into master.** This will ensure convergence of the code, changelog entries, etc.
+
+  6. **Announce the release as appropriate.** Ping owners of any depending components if the release is done mainly to unblock them.
