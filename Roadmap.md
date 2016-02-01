@@ -36,7 +36,7 @@ The next big milestone after the initial release would take our existing core an
 - [x] start on live read support in adapters (depends on above)
 - [ ] Flow control and scheduler model coordinating sources and sinks [#167](https://github.com/juttle/juttle/issues/167)
 - [ ] FTS operator [#156](https://github.com/juttle/juttle/issues/56)
-- [ ] support for points with structure (arrays, objects) [#55](https://github.com/juttle/juttle/issues/55)
+- [x] support for points with structure (arrays, objects) [#55](https://github.com/juttle/juttle/issues/55)
 
 #### Adapters
 - [ ] elastic adapter: support live [#52](https://github.com/juttle/juttle-elastic-adapter/issues/52)
