@@ -32,8 +32,8 @@ The next big milestone after the initial release would take our existing core an
 ### Headline Features
 
 #### Juttle
-- [ ] adapter common refactoring (proc.source base class and ref) [#66](https://github.com/juttle/juttle/issues/66), [#67](https://github.com/juttle/juttle/issues/67)
-- [ ] start on live read support in adapters (depends on above)
+- [x] adapter common refactoring (proc.source base class and ref) [#66](https://github.com/juttle/juttle/issues/66), [#67](https://github.com/juttle/juttle/issues/67)
+- [x] start on live read support in adapters (depends on above)
 - [ ] Flow control and scheduler model coordinating sources and sinks [#167](https://github.com/juttle/juttle/issues/167)
 - [ ] FTS operator [#156](https://github.com/juttle/juttle/issues/56)
 - [ ] support for points with structure (arrays, objects) [#55](https://github.com/juttle/juttle/issues/55)
