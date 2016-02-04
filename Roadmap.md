@@ -1,71 +1,42 @@
 ## Planned Releases
 
-- [x] [0.1 Initial Release](#initial-release-01)
-- [ ] [0.4 Real Dataflow Release](#real-dataflow-release-04)
-- [ ] [1.0 Release](#10-release)
-- [Beyond 1.0](#beyond-10)
-
 There will be intermediate releases about every 2 weeks, see [[Releases]].
 
 The nearest release is planned out, with headline features linked to specific GitHub issues.
 
 For 1.0 and beyond, run this [waffle query for "idea" issues](https://waffle.io/juttle/juttle?label=idea).
 
-## Initial Release (0.1)
-
-Done at Xmas 2015. Followed by 0.2 and 0.3 incremental releases.
-
-### Headline Features
-
-- [x] juttle: language core and CLI for interactive Juttle development
-- [x] juttle-viz: charts library
-- [x] outrigger: local development environment for juttle
-- [x] bultin sources: file, http, emit, stochastic
-- [x] external backends: elastic (logstash), influx, graphite, sqlite, postgres, twitter
-
-## Real Dataflow Release (0.4)
-
-Goal: January 2016
-
-The next big milestone after the initial release would take our existing core and add the necessary bits to make it a respectable dataflow computation model. Specifically this would implement the scheduler and flow control model described in [Juttle Timing Model](https://github.com/juttle/juttle/issues/167) and integrate true live sources that use that model.
+## Release 4/2016
 
 ### Headline Features
 
 #### Juttle
-- [x] adapter common refactoring (proc.source base class and ref) [#66](https://github.com/juttle/juttle/issues/66), [#67](https://github.com/juttle/juttle/issues/67)
-- [x] start on live read support in adapters (depends on above)
-- [ ] Flow control and scheduler model coordinating sources and sinks [#167](https://github.com/juttle/juttle/issues/167)
-- [ ] FTS operator [#156](https://github.com/juttle/juttle/issues/56)
-- [x] support for points with structure (arrays, objects) [#55](https://github.com/juttle/juttle/issues/55)
+- Flow control and scheduler model coordinating sources and sinks [#167](https://github.com/juttle/juttle/issues/167)
+- Finish support for referencing fields points with structure [#135](https://github.com/juttle/juttle/issues/135)
 
 #### Adapters
-- [ ] elastic adapter: support live [#52](https://github.com/juttle/juttle-elastic-adapter/issues/52)
-- [ ] http adapter: 
-   - time filtering [#194](https://github.com/juttle/juttle/issues/194), 
-   - paging with -offset/-step [#195](https://github.com/juttle/juttle/issues/195), 
-   - http -listen mode [#111](https://github.com/juttle/juttle/issues/111)
-- [ ] s3 adapter (new): `read s3` and `write s3` with configurable credentials [#196](https://github.com/juttle/juttle/issues/196)
-- [ ] redis adapter: TBD improvements
-- [ ] opentsdb adapter (new)
+- elastic adapter: support live [#52](https://github.com/juttle/juttle-elastic-adapter/issues/52)
+- http adapter:
+   - time filtering [#194](https://github.com/juttle/juttle/issues/194),
+   - paging with -offset/-step [#195](https://github.com/juttle/juttle/issues/195),
+- s3 adapter (new): `read s3` and `write s3` with configurable credentials [#196](https://github.com/juttle/juttle/issues/196)
 
-#### Outrigger
-- [ ] outrigger: high level goal to plan for "production" model [#31](https://github.com/juttle/outrigger/issues/31)
-- [x] outrigger: error reporting [#29](https://github.com/juttle/outrigger/issues/29)
-- [ ] outrigger: file browsing [#76](https://github.com/juttle/outrigger/issues/76)
-- [ ] outrigger: in-browser editor [#30](https://github.com/juttle/outrigger/issues/29) and juttle viewer [#59](https://github.com/juttle/outrigger/issues/59)
-- [ ] outrigger: bundle / hot reload
-- [ ] outrigger: support full set of inputs [#27](https://github.com/juttle/outrigger/issues/27), [#28](https://github.com/juttle/outrigger/issues/28)
-- [ ] outrigger: containerized for easy demos [#20](https://github.com/juttle/outrigger/issues/20)
+#### Juttle Engine
+- Improve error reporting
+
+#### Juttle Workbench
+- Improve error reporting
+- Convert to a SPA with file browsing
+
+#### Embedded Juttle
+- Initial release
 
 #### Quality
-- [ ] docs: resurrect the tutorial [#77](https://github.com/juttle/outrigger/issues/77)
-- [ ] examples: provide a good set of demo-style examples [#15](https://github.com/juttle/outrigger/issues/15)
-- [ ] test coverage: 
+- docs: resurrect the tutorial [#77](https://github.com/juttle/outrigger/issues/77)
+- test coverage: 
    - docker-based app tests [#12](https://github.com/juttle/outrigger/issues/12), [#66](https://github.com/juttle/outrigger/issues/66), 
    - demo tests [#78](https://github.com/juttle/outrigger/issues/77), 
    - juttle-viz tests [#16](https://github.com/juttle/juttle-viz/issues/16), [#11](https://github.com/juttle/juttle-viz/issues/11)
-
-We expect more incremental releases between 0.4 and 1.0.
 
 ## 1.0 Release
 
