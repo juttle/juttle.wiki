@@ -43,7 +43,7 @@ The default values of `-from` and `-to` depend on the adapter class:
 There are few additional rules:
 
   * Either `-from`/`-to` or `-last` can be present. This avoids confusion about which option has a priority in case of conflicting values.
-  * `-from` must be less or equal to `-to`. This avoids queries which will always return an empty result.
+  * `-from` must be less than `-to`. This avoids queries which will always return an empty result.
 
 Together, the options specify query portions and thus a query type. Again, the semantics depends on the adapter class.
 
@@ -75,8 +75,8 @@ Here are examples of various queries (readily convertible into test cases for va
 ```juttle
 read adapter -from :2h ago: -to :1h ago: -last :1h:   // Error, all of -from/-to/-last present.
 read adapter -from :1h ago: -to :2h ago:              // Error, -from > -to.
+read adapter -from :1h ago: -to :1h ago:              // Error, -from = -to.
 
-read adapter -from :1h ago: -to :1h ago:              // Historical query, returns empty data.
 read adapter -from :2h ago: -to :1h ago:              // Historical query, returns 1 hour of data in the past.
 read adapter -from :1h from now: -to :2h from now:    // Historical query, returns 1 hour of data in the future.
 read adapter -from :1h ago:                           // Historical query, equal to -from :1h ago: -to :end:.
@@ -90,8 +90,8 @@ read adapter                                          // Historical query, equal
 read adapter                                          // Error, no -from/-to/-last.
 read adapter -from :2h ago: -to :1h ago: -last :1h:   // Error, all of -from/-to/-last present.
 read adapter -from :1h ago: -to :2h ago:              // Error, -from > -to.
+read adapter -from :1h ago: -to :1h ago:              // Error, -from = -to.
 
-read adapter -from :1h ago: -to :1h ago:              // Historical query, returns empty data.
 read adapter -from :2h ago: -to :1h ago:              // Historical query, returns 1 hour of data in the past.
 read adapter -from :1h from now: -to :2h from now:    // Historical query, returns 1 hour of data in the future.
 read adapter -from :1h ago:                           // Historical query, equal to -from :1h ago: -to :now:.
