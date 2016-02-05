@@ -13,7 +13,7 @@ For 1.0 and beyond, run this [waffle query for "idea" issues](https://waffle.io/
 #### Juttle
 - Flow control and scheduler model coordinating sources and sinks [#167](https://github.com/juttle/juttle/issues/167)
 - Finish support for referencing fields points with structure [#135](https://github.com/juttle/juttle/issues/135)
-- Refactoring: move to ES6 classes [#341]
+- Refactoring: move to ES6 classes [#341](https://github.com/juttle/juttle/issues/341)
 
 #### Adapters
 - elastic adapter: support live [#52](https://github.com/juttle/juttle-elastic-adapter/issues/52)
