@@ -6,31 +6,41 @@ The nearest release is planned out, with headline features linked to specific Gi
 
 For 1.0 and beyond, run this [waffle query for "idea" issues](https://waffle.io/juttle/juttle?label=idea).
 
-## Release 4/2016
+## Release #4 2016
 
-### Headline Features
+### Goals
 
-#### Juttle
-- Flow control and scheduler model coordinating sources and sinks [#167](https://github.com/juttle/juttle/issues/167)
-- Finish support for referencing fields points with structure [#135](https://github.com/juttle/juttle/issues/135)
-- Refactoring: move to ES6 classes [#341](https://github.com/juttle/juttle/issues/341)
+#### Initial experience
+- increase initial interest in the project (through website, etc)
+- improve initial experience with juttle-viewer (file browsing, etc)
+- extirpate outrigger, i.e. finish splitting up repos to release juttle-engine, service, and viewer, + updated docs
+- work around npm install pitfalls
 
-#### Adapters
-- elastic adapter: support live [#52](https://github.com/juttle/juttle-elastic-adapter/issues/52)
-- http adapter:
-   - time filtering [#194](https://github.com/juttle/juttle/issues/194),
-   - paging with -offset/-step [#195](https://github.com/juttle/juttle/issues/195),
-- s3 adapter (new): `read s3` and `write s3` with configurable credentials [#196](https://github.com/juttle/juttle/issues/196)
+#### Debuggability
+- better debugging and error reporting in juttle-viewer
+- debuggability of juttle-engine
 
-#### Juttle Engine
-- Improve error reporting
+#### Adapters (all)
+- achieve uniformity of experience across adapters
+- adapter versioning
+- publish example adapter template
+- allow adapters to publish their stdlib modules
 
-#### Juttle Workbench
-- Improve error reporting
-- Convert to a SPA with file browsing
+#### Internal
+- switch to ES6 classes [#341](https://github.com/juttle/juttle/issues/341)
+- more adapter tests + code coverage tracking
+
+#### Other
+- http pagination with -offset/-step [#195](https://github.com/juttle/juttle/issues/195)
+
+#### Juttle Core 
+- filter API
+- nested points full support incl. `reduce by a.b.c` [#135](https://github.com/juttle/juttle/issues/135)
+- `-every` supported through the flow graph
+- scheduler implementation [#167](https://github.com/juttle/juttle/issues/167)
 
 #### Embedded Juttle
-- Initial release
+- Make it more official
 
 #### Quality
 - docs: resurrect the tutorial [#77](https://github.com/juttle/outrigger/issues/77)
