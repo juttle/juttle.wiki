@@ -7,8 +7,9 @@
    - [[Adding Wikis]]
    - [[Adapter Publishing Checklist]]
    - [[Releases]]
-- Design Docs
+- Spec and Design Docs
    - [[Time Range Semantics]]
    - [[String Representation of Juttle Values]]
+   - [[Language Comparison]]
 - Test Docs
    - [[Adapter Test Checklist]]
