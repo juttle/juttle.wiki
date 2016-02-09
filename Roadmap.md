@@ -11,25 +11,22 @@ For 1.0 and beyond, run this [waffle query for "idea" issues](https://waffle.io/
 Goals for the 4th release of 2016 (due around 2/23).
 
 #### Initial experience
-- increase initial interest in the project (through website, etc)
-- improve initial experience with juttle-viewer (file browsing, etc)
-- extirpate outrigger, i.e. finish splitting up repos to release juttle-engine, service, and viewer, + updated docs
-- work around npm install pitfalls
+- Improve user experience with juttle-viewer (file browsing, etc)
+- Help and workarounds for npm install pitfalls
 
 #### Debuggability
 - better debugging and error reporting in juttle-viewer:
    + debug logging [juttle-viewer#7](https://github.com/juttle/juttle-viewer/issues/7)
    + better error reporting [juttle-viewer#8](https://github.com/juttle/juttle-viewer/issues/8)
-- debuggability of juttle-engine
+- debuggability of juttle-engine:
+   + control debug logging with environment variables [juttle#373](https://github.com/juttle/juttle/issues/373) and [juttle-service#23](https://github.com/juttle/juttle-service/issues/23)
 
-#### Adapters (all)
+#### Adapters
 - achieve uniformity of experience across adapters [#84](https://github.com/juttle/juttle/issues/84)
-- adapter versioning [#367](https://github.com/juttle/juttle/issues/367)
+- adapter api versioning [#367](https://github.com/juttle/juttle/issues/367)
 - publish example adapter template [#368](https://github.com/juttle/juttle/issues/368)
 - allow adapters to publish their stdlib modules [#325](https://github.com/juttle/juttle/issues/325)
 - more tests and code coverage (see Quality)
-
-#### Adapter Specific
 - http pagination with -offset/-step [#195](https://github.com/juttle/juttle/issues/195)
 
 #### Juttle Core 
