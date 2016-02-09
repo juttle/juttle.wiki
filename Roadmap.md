@@ -17,7 +17,8 @@ For 1.0 and beyond, run this [waffle query for "idea" issues](https://waffle.io/
 - work around npm install pitfalls
 
 #### Debuggability
-- better debugging and error reporting in juttle-viewer
+- better debugging and error reporting in juttle-viewer:
+   + debug logging https://github.com/juttle/juttle-viewer/issues/7
 - debuggability of juttle-engine
 
 #### Adapters (all)
