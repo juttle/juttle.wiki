@@ -6,9 +6,9 @@ The nearest release is planned out, with headline features linked to specific Gi
 
 For 1.0 and beyond, run this [waffle query for "idea" issues](https://waffle.io/juttle/juttle?label=idea).
 
-## Release #4 2016
+## Release 2016.4
 
-### Goals
+Goals for the 4th release of 2016 (due around 2/23).
 
 #### Initial experience
 - increase initial interest in the project (through website, etc)
@@ -18,37 +18,41 @@ For 1.0 and beyond, run this [waffle query for "idea" issues](https://waffle.io/
 
 #### Debuggability
 - better debugging and error reporting in juttle-viewer:
-   + debug logging https://github.com/juttle/juttle-viewer/issues/7
+   + debug logging [juttle-viewer#7](https://github.com/juttle/juttle-viewer/issues/7)
+   + better error reporting [juttle-viewer#8](https://github.com/juttle/juttle-viewer/issues/8)
 - debuggability of juttle-engine
 
 #### Adapters (all)
-- achieve uniformity of experience across adapters
-- adapter versioning
-- publish example adapter template
-- allow adapters to publish their stdlib modules
+- achieve uniformity of experience across adapters [#84](https://github.com/juttle/juttle/issues/84)
+- adapter versioning [#367](https://github.com/juttle/juttle/issues/367)
+- publish example adapter template [#368](https://github.com/juttle/juttle/issues/368)
+- allow adapters to publish their stdlib modules [#325](https://github.com/juttle/juttle/issues/325)
+- more tests and code coverage (see Quality)
 
-#### Internal
-- switch to ES6 classes [#341](https://github.com/juttle/juttle/issues/341)
-- more adapter tests + code coverage tracking
-
-#### Other
+#### Adapter Specific
 - http pagination with -offset/-step [#195](https://github.com/juttle/juttle/issues/195)
 
 #### Juttle Core 
-- filter API
+- switch to ES6 classes [#341](https://github.com/juttle/juttle/issues/341)
+- filter API [#319](https://github.com/juttle/juttle/issues/319)
 - nested points full support incl. `reduce by a.b.c` [#135](https://github.com/juttle/juttle/issues/135)
-- `-every` supported through the flow graph
+- `-every` supported through the flow graph [#52](https://github.com/juttle/juttle/issues/52), [#53](https://github.com/juttle/juttle/issues/53)
 - scheduler implementation [#167](https://github.com/juttle/juttle/issues/167)
 
 #### Embedded Juttle
 - Make it more official
 
 #### Quality
+- bug fixing, see [query for assigned bugs](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Ajuttle+label%3Abug+label%3Aassigned)
 - docs: resurrect the tutorial [#77](https://github.com/juttle/outrigger/issues/77)
-- test coverage: 
-   - docker-based app tests [#12](https://github.com/juttle/outrigger/issues/12), [#66](https://github.com/juttle/outrigger/issues/66), 
-   - demo tests [#78](https://github.com/juttle/outrigger/issues/77), 
-   - juttle-viz tests [#16](https://github.com/juttle/juttle-viz/issues/16), [#11](https://github.com/juttle/juttle-viz/issues/11)
+- add nightly integration tests [juttle-engine#3](https://github.com/juttle/juttle-engine/issues/3)
+- run adapter unit tests against latest juttle versions [juttle-engine#4](https://github.com/juttle/juttle-engine/issues/4)
+- add code coverage to all supported adapters [juttle-engine#8](https://github.com/juttle/juttle-engine/issues/8)
+- moar adapter tests [elastic#88](https://github.com/juttle/juttle-elastic-adapter/issues/88) + more after auditing existing tests with code coverage reports
+- for next release:
+   + [demo tests](https://github.com/juttle/outrigger/issues/78)
+   + [expand app tests](https://github.com/juttle/outrigger/issues/66)
+
 
 ## 1.0 Release
 
