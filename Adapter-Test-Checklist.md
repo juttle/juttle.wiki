@@ -1,19 +1,46 @@
 When implementing a new Juttle adapter, follow this checklist to make sure all recommended test cases are covered.
 
-The end-to-end tests we will have using outrigger will attempt to exercise each adapter, but only with a single test per adapter, not covering different juttles and options; that level of functional testing is left to the adapter's unit tests.
+The end-to-end tests we will have in juttle-engine will attempt to exercise each adapter, but only with a single test per adapter, not covering different juttles and options; that level of functional testing is left to the adapter's unit tests.
+
+Unit tests imply using a mock for the backend. Adapters are also encouraged to run integration tests against a real instance of the backend, ideally brought up as a docker container.
 
 ## From/to time interval handling
 
+- [ ] Validate that you conform to [[Time-Range-Semantics]
 - [ ] verify that `-from` is inclusive
 - [ ] verify that `-to` is exclusive
 - [ ] verify that `from :0: -to :now:` gets all stored data
 - [ ] test that you correctly move from historical to live with `-from :past-moment: -to :future-moment:` (or `-to :forever:`). One way to do it is to feed data with monotonically increasing values, and validate that you get no gaps and no duplicates.
 
+## Read Filters
+
+The adapter should support these types of filters in `read`, or error out if any are not supported:
+
+- [ ] match on field `fieldname = value` and `fieldname != value` for string, number, boolean, time (moments and durations)
+- [ ] for numbers, `fieldname > value` (and >=, <, <=)
+- [ ] nullness check `fieldname = null` or `fieldname != null`
+- [ ] glob on field `fieldname ~ '*value*'`
+- [ ] regex on field `fieldname ~ /value/`
+- [ ] field value in list `fieldname in [ 'v1', 'v2']`
+- [ ] full text search `'search string'`
+- [ ] supported filter expressions combined with AND, OR, NOT
+
+If adapter has a `-raw` mode, check that it's exclusive with read filters.
+
 ## Optimizations
 
-- [ ] Test for each optimization, covering optimized path and intentionally unoptimizing it and comparing results.
+Commonly optimized juttle expressions include:
 
-Details: for each optimization of Juttle procs/reducers that the adapter pushes to the backend for execution, write a test case with juttle that covers optimized behavior; the same juttle with addition of something like `put unoptimized = true` that will result in unoptimized execution; compare the results from both paths, they generally should match. If in some cases they don't match (for example, the backend does different rounding that Juttle runtime), set correct expectation in the test with a note explaining why.
+- [ ] `reduce count()`
+- [ ] `reduce avg(), min(), max()` - some adapters may optimize more exotic reducers too
+- [ ] `reduce by`
+- [ ] `reduce -every [-on]`
+- [ ] `head N`, `tail N`
+- [ ] `sort`
+
+Test for each optimization, covering optimized path and intentionally unoptimizing it and comparing results.
+
+Details: for each optimization of Juttle procs/reducers that the adapter pushes to the backend for execution, write a test case with juttle that covers optimized behavior; the same juttle with `read -optimize false` or something like `put unoptimized = true` that will result in unoptimized execution; compare the results from both paths, they generally should match. If in some cases they don't match (for example, the backend does different rounding that Juttle runtime), set correct expectation in the test with a note explaining why.
 
 - [ ] If there are no optimizations, have a couple of happy-path testcases, such as `read adapter | tail 2` and `read adapter | reduce count()`.
 
