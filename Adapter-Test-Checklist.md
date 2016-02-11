@@ -10,7 +10,21 @@ Unit tests imply using a mock for the backend. Adapters are also encouraged to r
 - [ ] verify that `-from` is inclusive
 - [ ] verify that `-to` is exclusive
 - [ ] verify that `from :0: -to :now:` gets all stored data
-- [ ] test that you correctly move from historical to live with `-from :past-moment: -to :future-moment:` (or `-to :forever:`). One way to do it is to feed data with monotonically increasing values, and validate that you get no gaps and no duplicates.
+
+## Live reads
+
+If your adapter implements pseudo live as provided by the base class:
+
+- [ ] live read using `-every`
+- [ ] live read using `-lag`
+
+If your adapter implements true live independently:
+
+- [ ] test true live read
+
+In both cases:
+
+- [ ] test that you correctly move from historical to live with `-from :past-moment: -to :end:`. One way to do it is to feed data with monotonically increasing values, and validate that you get no gaps and no duplicates.
 
 ## Read Filters
 
@@ -31,12 +45,15 @@ If adapter has a `-raw` mode, check that it's exclusive with read filters.
 
 Commonly optimized juttle expressions include:
 
-- [ ] `reduce count()`
-- [ ] `reduce avg(), min(), max()` - some adapters may optimize more exotic reducers too
+- [ ] `reduce count(), count_unique()`
+- [ ] `reduce avg(), min(), max(), sum()` - some adapters may optimize more exotic reducers too
 - [ ] `reduce by`
+- [ ] `reduce <reducer> by`
 - [ ] `reduce -every [-on]`
 - [ ] `head N`, `tail N`
 - [ ] `sort`
+- [ ] `uniq` maybe
+- [ ] `keep` if [unblocked](https://github.com/juttle/juttle/issues/221)
 
 Test for each optimization, covering optimized path and intentionally unoptimizing it and comparing results.
 
