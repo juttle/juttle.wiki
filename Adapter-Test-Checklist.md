@@ -31,7 +31,7 @@ In both cases:
 The adapter should support these types of filters in `read`, or error out if any are not supported:
 
 - [ ] match on field `fieldname = value` and `fieldname != value` for string, number, boolean, time (moments and durations)
-- [ ] for numbers, `fieldname > value` (and >=, <, <=)
+- [ ] for numbers and time, `fieldname > value` (and >=, <, <=); don't allow math on strings and booleans
 - [ ] nullness check `fieldname = null` or `fieldname != null`
 - [ ] glob on field `fieldname ~ '*value*'`
 - [ ] regex on field `fieldname ~ /value/`
@@ -64,6 +64,15 @@ Details: for each optimization of Juttle procs/reducers that the adapter pushes 
 ## Configuration
 
 - [ ] Every configurable option for the adapter should be exercised by a test.
+
+## Write path
+
+If the adapter supports write, test writing points, then read them back to validate.
+
+- [ ] happy path: write good points with default options
+- [ ] if applicable: write good points with different non-default options
+- [ ] negative: try to write bad points (lacking time, etc), get error.
+- [ ] negative: try to write to bad destinations (table doesn't exist, etc), get error.
 
 ## Limits
 
