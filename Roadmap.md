@@ -38,7 +38,7 @@ Goals for the 4th release of 2016 (due around 2/23).
 - [x] scheduler implementation [#167](https://github.com/juttle/juttle/issues/167)
 
 #### Embedded Juttle
-- [ ] Make it more official
+- [x] Make it more official
 
 #### Quality
 - bug fixing, see [query for assigned bugs](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Ajuttle+label%3Abug+label%3Aassigned)
