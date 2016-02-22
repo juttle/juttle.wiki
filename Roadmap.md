@@ -32,7 +32,7 @@ Goals for the 4th release of 2016 (due around 2/23).
 #### Juttle Core 
 - [x] switch to ES6 classes [#341](https://github.com/juttle/juttle/issues/341)
 - [x] filter API [#319](https://github.com/juttle/juttle/issues/319)
-- nested points full support incl. `reduce by a.b.c` [#135](https://github.com/juttle/juttle/issues/135)
+- [ ] nested points full support incl. `reduce by a.b.c` [#135](https://github.com/juttle/juttle/issues/135)
 - [x] `-every` supported through the flow graph [#52](https://github.com/juttle/juttle/issues/52), 
 - [x] `-every` supported in all procs [#53](https://github.com/juttle/juttle/issues/53)
 - [x] scheduler implementation [#167](https://github.com/juttle/juttle/issues/167)
