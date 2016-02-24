@@ -85,7 +85,7 @@ There were many changes in the filter AST in order to clean it up. The following
 
   * `SimpleFilterTerm` nodes which contain `StringLiteral` (and thus represent FTS) were replaced with structurally simpler `FulltextFilterTerm` nodes. And `SimpleFilterTerm` nodes which contain `FilterLiteral` (and thus represent embedded filter expression coming from an input) were replaced with the actual `FilterLiteral` AST (effectively inlining the literal).
 
-    In most cases, this replacing code like this:
+    In most cases, this means replacing code like this:
 
     ```javascript
     visitSimpleFilterTerm(node) {
