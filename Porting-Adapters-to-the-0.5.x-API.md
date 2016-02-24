@@ -38,6 +38,11 @@ The adapter API is now consolidated and versioned, which requires several change
     });
     ```
 
+## Package.json Changes
+
+  * Remove juttle from `peerDependencies`.
+  * Add `"juttleAdapterAPI": "^0.5.0"` to indicate compatibility.
+
 ## Base Class Changes
 
   * Both `AdapterRead` and `AdapterWrite` now implement basic option validation logic and check presence of adapter options automatically. To make this mechanism work, remove any custom logic that checked presence of options and override the `allowedOptions` and `requiredOptions` methods and return arrays listing the options:
