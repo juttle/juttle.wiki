@@ -38,10 +38,7 @@ The adapter API is now consolidated and versioned, which requires several change
     });
     ```
 
-## Package.json Changes
-
-  * Remove juttle from `peerDependencies`.
-  * Add `"juttleAdapterAPI": "^0.5.0"` to indicate compatibility.
+  * In `package.json`, remove `juttle` from `peerDependencies` and add `"juttleAdapterAPI": "^0.5.0"` to indicate compatibility.
 
 ## Base Class Changes
 
