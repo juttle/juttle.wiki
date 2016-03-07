@@ -12,7 +12,7 @@ Goals for the 5th release of 2016 (due around 03/07).
 
 #### Viewer
 - [ ] save inputs [juttle-viewer#34](https://github.com/juttle/juttle-viewer/issues/34)
-- [ ] new layout [juttle-viewer#33](https://github.com/juttle/juttle-viewer/issues/33)
+- [x] new layout [juttle-viewer#33](https://github.com/juttle/juttle-viewer/issues/33)
 - [ ] control to stop program [juttle-viewer#23](https://github.com/juttle/juttle-viewer/issues/23)
 - [ ] entry page: no big black screen [juttle-viewer#35](https://github.com/juttle/juttle-viewer/issues/35)
 - [ ] expose debug logging [juttle-viewer#7](https://github.com/juttle/juttle-viewer/issues/7)
