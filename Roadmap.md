@@ -18,13 +18,13 @@ Goals for the 5th release of 2016 (due around 03/07).
 - [ ] expose debug logging [juttle-viewer#7](https://github.com/juttle/juttle-viewer/issues/7)
 
 #### Adapters
-- [ ] port to juttle API v0.5
+- [x] port to juttle API v0.5
 - [ ] config consistency [#84](https://github.com/juttle/juttle/issues/84)
 - [ ] allow adapters to publish their stdlib modules [#325](https://github.com/juttle/juttle/issues/325)
 
 #### Juttle Core 
-- [ ] switch to bluebird3
-- [ ] get rid of peerDependency (to be done in 2016.4 release)
+- [ ] switch to bluebird3 - cancelled
+- [x] get rid of peerDependency (to be done in 2016.4 release)
 - [ ] proposal for `describe <adapter>` to get schema/metadata info [#482](https://github.com/juttle/juttle/issues/482)
 - [ ] nested points full support incl. `reduce by a.b.c` [#135](https://github.com/juttle/juttle/issues/135)
 - [ ] `-every` supported in all procs [#53](https://github.com/juttle/juttle/issues/53)
