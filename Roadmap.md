@@ -32,12 +32,12 @@ Goals for the 5th release of 2016 (due around 03/07).
 - [ ] add annotate stdlib sub [#466](https://github.com/juttle/juttle/issues/466)
 
 #### Juttle-viz
-- [ ] view markdown [juttle-viz#62](https://github.com/juttle/juttle-viz/issues/62)
+- [x] view markdown [juttle-viz#62](https://github.com/juttle/juttle-viz/issues/62)
 
 #### Quality
 - bug fixing, see [query for assigned bugs](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Ajuttle+label%3Abug+label%3Aassigned)
-- [ ] add nightly integration tests [juttle-engine#3](https://github.com/juttle/juttle-engine/issues/3)
-- [ ] run adapter unit tests against latest juttle versions [juttle-engine#4](https://github.com/juttle/juttle-engine/issues/4)
+- [x] add tests to cover demo juttles [juttle-engine#49](https://github.com/juttle/juttle-engine/issues/49)
+- [ ] add charts tests [juttle-engine#43](https://github.com/juttle/juttle-engine/issues/43)
 - [ ] add code coverage to adapters: opentsdb, aws, gmail [juttle-engine#8](https://github.com/juttle/juttle-engine/issues/8)
 - [ ] more adapter tests after auditing existing tests with code coverage reports
 
