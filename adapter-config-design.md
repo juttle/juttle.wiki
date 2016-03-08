@@ -74,7 +74,7 @@ path: "path"
 ```
 
 ## Adapter implementation
-Adapters will receive a single format: (always an array, always with `id`s)
+Adapters will receive a single format (always an array, always with `id`s) and will use the first by default.
 ```
 [
   {
@@ -100,5 +100,6 @@ All options 1-3 should be accepted allowing the user to use the simplest form th
 
 ## Additional thoughts:
 
-- Errors before adapter instantiation: Throw if there is no `id` value in any one config object (after `default` added to first/only object).
+- Errors before adapter instantiation: Throw if there is no `id` value in any one config object (after `default` added to first/only object if no id present).
 - Documentation: The readme for adapters will only mention options 1 and 2.
+- ids: Any multi-connection object needs unique `id`s but if `id`s are assigned the adapters will use the use the first in the array as the default connection.
