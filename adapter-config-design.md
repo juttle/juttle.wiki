@@ -1,7 +1,11 @@
-Here are all the options for users to config their adapters (I think all of these should be accepted):
+## Goal
+Most simply and consistently across adapters, allow users to configure one or multiple connections in addition to a single path to the adapter module. 
 
-### 1. Config may be an object.
-- User writes:
+## Options and Problems
+
+### 1. Single connection object.
+- Eval: Simple, can include `path`, but does not allow for several connections/environments (e.g. prod/staging/dev).
+- Example: 
 ```
 {
   host: 'local',
@@ -9,17 +13,11 @@ Here are all the options for users to config their adapters (I think all of thes
   path: 'optional'
 }
 ```
-- Adapter receives:
-```
-[{
-  id: "default,
-  host: 'local',
-  port: 5432
-}]
-```
 
-### 2. Config is an array (cannot override path)
-- User writes:
+### 2. An array of connection objects
+- Description: Each member of array has a unique `id` field so the user can indicate which connection to use.
+- Eval: Simple but we cannot assign `path` to the array unless we enforce some hacky rule to always insert it into the first element.
+- Example: 
 ```
 [
 {
@@ -34,11 +32,11 @@ Here are all the options for users to config their adapters (I think all of thes
 }
 ]
 ```
-- Adapter receives:
-same as what user puts in above.
 
-### 3. Multiple instances and path:
-- User writes:
+### 3. An object with a key `instances`
+- Description: An object with a key `instances` that holds option number 2 above but also has optional key `path`. 
+- Eval: An extra layer of nesting in a config file is less simple than option 1 and 2 and user usually won't need to specify path anyway so most of the time this structure won't be necessary.
+- Example:
 ```
 { 
 instances:[
@@ -56,7 +54,30 @@ instances:[
 path: "path"
 }
 ```
-- Adapter receives:
+
+### 4. An object with with unique key `id`s
+- Description: An object with a key `path` and connection objects as values behind unique `id` keys.
+- Eval: Less simple due to nesting and can be ambiguous if you allow a single connection object as well.
+- Example:
+```
+{
+  default: {
+    host: 'local',
+    port: 5432
+  }
+  prod: {
+    host: 'prod',
+    port: 5432
+  }
+  path: 'path'
+}
+```
+
+## Suggested Solution
+All options 1-3 should be accepted allowing the user to use the simplest form they need.
+
+## Adapter implementation
+Adapters will receive a single format: (always an array, always with `id`s)
 ```
 [
   {
@@ -68,11 +89,12 @@ path: "path"
     id: "prod",
     host: 'local',
     port: 5432
-  }
+  },
 ]
 ```
 
-Errors before it hits adapter:
-If there is no `id` value in any one config object (after `default` added to first/only object), throw.
+## Errors before adapter instantiation
+Throw if there is no `id` value in any one config object (after `default` added to first/only object).
 
-The readme for adapters will only explicitly mention options 1 and 2.
+## Documentation
+The readme for adapters will only mention options 1 and 2.
