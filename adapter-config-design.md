@@ -73,9 +73,6 @@ path: "path"
 }
 ```
 
-## Suggested Solution
-All options 1-3 should be accepted allowing the user to use the simplest form they need.
-
 ## Adapter implementation
 Adapters will receive a single format: (always an array, always with `id`s)
 ```
@@ -93,8 +90,15 @@ Adapters will receive a single format: (always an array, always with `id`s)
 ]
 ```
 
-## Errors before adapter instantiation
-Throw if there is no `id` value in any one config object (after `default` added to first/only object).
+## Suggested Solution
+All options 1-3 should be accepted allowing the user to use the simplest form they need.
+- As simple and flexible as the configuration data requires it to be.
+- No unnecessary nesting.
+- No ambiguity.
+- Adapters only need implement one format => standardized in Juttle repo.
+- Most of the current setups don't need any changing.
 
-## Documentation
-The readme for adapters will only mention options 1 and 2.
+## Additional thoughts:
+
+- Errors before adapter instantiation: Throw if there is no `id` value in any one config object (after `default` added to first/only object).
+- Documentation: The readme for adapters will only mention options 1 and 2.
