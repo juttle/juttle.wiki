@@ -1,3 +1,5 @@
+This roadmap covers all of juttle-engine projects, not only the juttle core.
+
 ## Planned Releases
 
 There will be intermediate releases about every 2 weeks, see [[Releases]].
@@ -6,46 +8,38 @@ The nearest release is planned out, with headline features linked to specific Gi
 
 For 1.0 and beyond, run this [waffle query for "idea" issues](https://waffle.io/juttle/juttle?label=idea).
 
-## Release 2016.5
+To see open bugs, run [waffle query for "bug" issues](https://waffle.io/juttle/juttle?label=bug).
 
-Goals for the 5th release of 2016 (due around 03/07).
+## Release 2016.7
 
-#### Viewer
-- [ ] save inputs [juttle-viewer#34](https://github.com/juttle/juttle-viewer/issues/34)
-- [x] new layout [juttle-viewer#33](https://github.com/juttle/juttle-viewer/issues/33)
-- [ ] control to stop program [juttle-viewer#23](https://github.com/juttle/juttle-viewer/issues/23)
-- [ ] entry page: no big black screen [juttle-viewer#35](https://github.com/juttle/juttle-viewer/issues/35)
-- [ ] expose debug logging [juttle-viewer#7](https://github.com/juttle/juttle-viewer/issues/7)
+Goals for the 7th release of 2016 (due around 04/05).
 
-#### Adapters
-- [x] port to juttle API v0.5
-- [ ] config consistency [#84](https://github.com/juttle/juttle/issues/84)
-- [ ] allow adapters to publish their stdlib modules [#325](https://github.com/juttle/juttle/issues/325)
-
-#### Juttle Core 
-- [ ] switch to bluebird3 - cancelled
-- [x] get rid of peerDependency (to be done in 2016.4 release)
-- [ ] proposal for `describe <adapter>` to get schema/metadata info [#482](https://github.com/juttle/juttle/issues/482)
-- [ ] nested points full support incl. `reduce by a.b.c` [#135](https://github.com/juttle/juttle/issues/135)
+#### Juttle Core
+- [ ] nested points full support incl. `reduce by a.b.c`, `sort a.b` [#135](https://github.com/juttle/juttle/issues/135)
 - [ ] `-every` supported in all procs [#53](https://github.com/juttle/juttle/issues/53)
+- [ ] proper inputs [#148](https://github.com/juttle/juttle/issues/148), [#558](https://github.com/juttle/juttle/issues/558)
+- [ ] fix `++` and `--` [#632](https://github.com/juttle/juttle/issues/632)
+- [ ] batch timestamps/intervals [#123](https://github.com/juttle/juttle/issues/123), [#523](https://github.com/juttle/juttle/issues/523), [#617](https://github.com/juttle/juttle/issues/617)
 - [ ] scheduler implementation [#167](https://github.com/juttle/juttle/issues/167)
+- [ ] stdlib testing/cleanup and surface the prediction module [#638](https://github.com/juttle/juttle/issues/638)
+- [ ] CLI should log at warning level, and send errors/warnings to stderr [#636](https://github.com/juttle/juttle/issues/636), [#637](https://github.com/juttle/juttle/issues/637)
 - [ ] add annotate stdlib sub [#466](https://github.com/juttle/juttle/issues/466)
 
-#### Juttle-viz
-- [x] view markdown [juttle-viz#62](https://github.com/juttle/juttle-viz/issues/62)
+#### Viewer
+- [ ] expose debug logging [juttle-viewer#7](https://github.com/juttle/juttle-viewer/issues/7), [juttle-engine#30](https://github.com/juttle/juttle-engine/issues/30)
+- [ ] release the in-browser editor
 
-#### Quality
-- bug fixing, see [query for assigned bugs](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Ajuttle+label%3Abug+label%3Aassigned)
-- [x] add tests to cover demo juttles [juttle-engine#49](https://github.com/juttle/juttle-engine/issues/49)
-- [ ] add charts tests [juttle-engine#43](https://github.com/juttle/juttle-engine/issues/43)
-- [ ] add code coverage to adapters: opentsdb, aws, gmail [juttle-engine#8](https://github.com/juttle/juttle-engine/issues/8)
-- [ ] more adapter tests after auditing existing tests with code coverage reports
+#### Adapters
+- [ ] include [splunk](https://github.com/juttle/juttle-splunk-adapter) adapter in juttle-engine build
+- [ ] include [google analytics](https://github.com/juttle/juttle-ga-adapter) adapter in juttle-engine build
+
+#### Juttle-viz
+- [ ] bug fixing [#84](https://github.com/juttle/juttle-viz/issues/84), [#28](https://github.com/juttle/juttle-viz/issues/28), [#4](https://github.com/juttle/juttle-viz/issues/4)
 
 #### Docs/Demos
-- [ ] resurrect the tutorial [juttle-engine#53](https://github.com/juttle/juttle-engine/issues/53)
 - [ ] add wiki on how to dashboard (wiki), add -row/-col to view docs as each view params
 - [ ] add doc on using stdlib
-- [ ] make a demo with github-based dataset for elastic search
+- [ ] moar demos
 
 
 ## 1.0 Release
